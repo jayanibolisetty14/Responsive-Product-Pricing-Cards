@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Responsive SaaS pricing cards with a Monthly/Yearly billing toggle.">
+  <title>Pricing Plans | Responsive Product Pricing Cards</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <section class="pricing" aria-labelledby="pricing-title">
+      <header class="pricing__header">
+        <h2 id="pricing-title">Simple pricing for every team</h2>
+        <p class="pricing__subtitle">Pick a plan that fits. Switch to yearly billing and save about 20%.</p>
+
+        <div class="toggle" role="group" aria-label="Billing period">
+          <button type="button" id="monthly" class="toggle__btn active" aria-pressed="true">Monthly</button>
+          <button type="button" id="yearly" class="toggle__btn" aria-pressed="false">
+            Yearly <span class="toggle__save">Save 20%</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="cards">
+        <!-- Starter -->
+        <article class="card" aria-labelledby="plan-starter">
+          <h3 id="plan-starter" class="card__name">Starter</h3>
+          <p class="card__tagline">For individuals just getting going.</p>
+          <p class="card__price">
+            <span class="currency" aria-hidden="true">₹</span>
+            <span class="price" data-monthly="199" data-yearly="1910">199</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>1 project</li>
+            <li>2 GB storage</li>
+            <li>Basic analytics</li>
+            <li>Community support</li>
+            <li>Email notifications</li>
+          </ul>
+          <a href="#" class="btn btn--outline">Get Started</a>
+        </article>
+
+        <!-- Pro (Popular) -->
+        <article class="card card--popular" aria-labelledby="plan-pro">
+          <span class="ribbon ribbon--popular">Popular</span>
+          <h3 id="plan-pro" class="card__name">Pro</h3>
+          <p class="card__tagline">For growing teams that need more power.</p>
+          <p class="card__price">
+            <span class="currency" aria-hidden="true">₹</span>
+            <span class="price" data-monthly="499" data-yearly="4790">499</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>10 projects</li>
+            <li>50 GB storage</li>
+            <li>Advanced analytics</li>
+            <li>Priority email support</li>
+            <li>Custom integrations</li>
+          </ul>
+          <a href="#" class="btn btn--solid">Start Free Trial</a>
+        </article>
+
+        <!-- Team (Best Value) -->
+        <article class="card card--value" aria-labelledby="plan-team">
+          <span class="ribbon ribbon--value">Best Value</span>
+          <h3 id="plan-team" class="card__name">Team</h3>
+          <p class="card__tagline">For larger organisations and agencies.</p>
+          <p class="card__price">
+            <span class="currency" aria-hidden="true">₹</span>
+            <span class="price" data-monthly="999" data-yearly="9590">999</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>Unlimited projects</li>
+            <li>500 GB storage</li>
+            <li>Team dashboards</li>
+            <li>24/7 chat support</li>
+            <li>Roles and permissions</li>
+          </ul>
+          <a href="#" class="btn btn--outline">Contact Sales</a>
+        </article>
+      </div>
+
+      <p class="pricing__note">All prices are made-up sample values in Indian rupees (₹), for demonstration only.</p>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
